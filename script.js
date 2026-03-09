@@ -103,7 +103,7 @@ document.getElementById('add-task-btn').addEventListener('click', addTask);
 
 // document.getElementById('add-task-btn').addEventListener('click', addTask);
 
-
+/*
 function addTask() {
     const inputField = document.getElementById('task-input');
     const taskList = document.getElementById('task-list');
@@ -125,7 +125,7 @@ function addTask() {
 }
 
 document.getElementById('add-task-btn').addEventListener('click', addTask);
-
+*/
 
 
 
@@ -188,3 +188,58 @@ document.addEventListener("DOMContentLoaded", function() {
 
 });
 */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    // Select DOM elements
+    const addButton = document.getElementById("add-task-btn");
+    const taskInput = document.getElementById("task-input");
+    const taskList = document.getElementById("task-list");
+
+    // Function to add a task
+    function addTask() {
+
+        // Get input value and remove extra spaces
+        const taskText = taskInput.value.trim();
+
+        // Check if input is empty
+        if (taskText === "") {
+            alert("Please enter a task");
+            return;
+        }
+
+        // Create list item
+        const li = document.createElement("li");
+        li.textContent = taskText;
+
+        // Create remove button
+        const removeButton = document.createElement("button");
+        removeButton.textContent = "Remove";
+        removeButton.className = "remove-btn";
+
+        // Remove task when button is clicked
+        removeButton.onclick = function () {
+            li.remove();
+        };
+
+        // Append button to list item
+        li.appendChild(removeButton);
+
+        // Append list item to task list
+        taskList.appendChild(li);
+
+        // Clear input field
+        taskInput.value = "";
+    }
+
+    // Add task when button is clicked
+    addButton.addEventListener("click", addTask);
+
+    // Add task when Enter key is pressed
+    taskInput.addEventListener("keypress", function (event) {
+        if (event.key === "Enter") {
+            addTask();
+        }
+    });
+
+});
