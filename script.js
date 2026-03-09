@@ -211,7 +211,7 @@ document.addEventListener("DOMContentLoaded", function () {
         // Create list item
         const li = document.createElement("li");
         li.textContent = taskText;
-
+classList.add
         // Create remove button
         const removeButton = document.createElement("button");
         removeButton.textContent = "Remove";
