@@ -103,7 +103,7 @@ document.getElementById('add-task-btn').addEventListener('click', addTask);
 
 // document.getElementById('add-task-btn').addEventListener('click', addTask);
 
-/*
+
 function addTask() {
     const inputField = document.getElementById('task-input');
     const taskList = document.getElementById('task-list');
@@ -125,13 +125,13 @@ function addTask() {
 }
 
 document.getElementById('add-task-btn').addEventListener('click', addTask);
-*/
 
 
 
 
 
 
+/*
 document.addEventListener("DOMContentLoaded", function() {
 
     // Select DOM elements
@@ -187,3 +187,4 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
 });
+*/
